@@ -1,1 +1,1 @@
-Welcome to the ocelot wiki!
+ocelot wiki
