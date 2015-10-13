@@ -1,3 +1,0 @@
-### Dev meetings
-
-### Documentation

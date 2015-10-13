@@ -1,0 +1,1 @@
+[ocelot](file:///home/ilya/Desktop/ocelot.jpg)
